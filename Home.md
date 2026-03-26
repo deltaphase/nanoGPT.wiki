@@ -2,8 +2,8 @@
 * platform: PC, with two GPU (NVIDIA GeForce RTX 2080 Ti, VRAM 11.0 GB), and muili-core CPU (36 cores i9, and 128GB RAM)
 * Ubuntu on WSL2 (Win10)
 * setup and test
-check system environment
-'nvidia-smi'
+check system environment  
+> nvidia-smi  
 
 install CUDA
 'pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118'
